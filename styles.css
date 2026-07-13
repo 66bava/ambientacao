@@ -6,70 +6,82 @@ body {
   margin: 0;
   min-height: 100vh;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: #f3f4f8;
-  color: #111;
+  background: #f3f8ff;
+  color: #1f2a44;
 }
+
 
 .container {
   max-width: 900px;
   margin: 0 auto;
-  padding: 30px 20px;
+  padding: 34px 20px;
+  text-align: center;
 }
 
 .topo {
-  text-align: center;
   padding: 20px 0 30px;
 }
 
 .topo h1 {
   margin: 0;
   font-size: 2.5rem;
+  letter-spacing: 0.2px;
+  color: #152a4b;
 }
 
 .topo p {
   margin: 12px auto 0;
   max-width: 640px;
-  color: #4b5563;
+  color: #4b5f7a;
   line-height: 1.7;
 }
+
 
 .cards {
   display: grid;
   gap: 20px;
+  justify-items: center;
 }
 
 .card {
+  width: 100%;
+  max-width: 720px;
   padding: 22px;
   border-radius: 20px;
   background: #ffffff;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 12px 30px rgba(23, 92, 255, 0.10);
+  border: 1px solid rgba(23, 92, 255, 0.14);
 }
+
 
 .card h2 {
   margin: 0 0 10px;
   font-size: 1.5rem;
+  color: #152a4b;
 }
 
 .card p {
   margin: 0 0 18px;
-  color: #4b5563;
+  color: #4b5f7a;
   line-height: 1.6;
 }
+
 
 .botao {
   display: inline-block;
   padding: 11px 18px;
   border-radius: 14px;
-  background: #111111;
+  background: #1767ff;
   color: #ffffff;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 700;
+  border: 1px solid rgba(23, 92, 255, 0.25);
 }
 
 .botao:hover {
-  background: #2d2d2d;
+  background: #0f52e3;
 }
+
 
 @media (max-width: 560px) {
   .container {
@@ -84,4 +96,5 @@ body {
     padding: 18px;
   }
 }
+
 
